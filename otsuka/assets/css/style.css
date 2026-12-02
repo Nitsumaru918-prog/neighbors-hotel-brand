@@ -83,7 +83,8 @@ ul, ol { list-style: none; }
   font-family: var(--en);
   font-size: clamp(9px,.8vw,11px);
   letter-spacing: .1em;
-  opacity: .5;
+  font-weight: 500;
+  opacity: .75;
   transition: opacity .3s;
 }
 .side-lang__list li a:hover { opacity: 1; }
@@ -185,7 +186,8 @@ ul, ol { list-style: none; }
   font-family: var(--en);
   font-size: 12px;
   letter-spacing: .1em;
-  opacity: .6;
+  font-weight: 500;
+  opacity: .8;
 }
 
 .sp-drawer__reserve { margin-top: 32px; }
@@ -490,7 +492,8 @@ ul, ol { list-style: none; }
   font-size: clamp(9px,.75vw,11px);
   letter-spacing: .35em;
   text-transform: uppercase;
-  opacity: .45;
+  font-weight: 500;
+  opacity: .65;
   margin-bottom: 6px;
 }
 .room-card__name {
@@ -504,7 +507,8 @@ ul, ol { list-style: none; }
 .room-card__detail {
   font-family: var(--ja);
   font-size: clamp(11px,.9vw,13px);
-  opacity: .5;
+  font-weight: 500;
+  opacity: .75;
   letter-spacing: .1em;
 }
 
@@ -710,17 +714,19 @@ ul, ol { list-style: none; }
 .site-footer__nav li a {
   font-family: var(--ja);
   font-size: clamp(10px,.8vw,12px);
-  opacity: .55;
+  color: #555555;
+  opacity: 1;
   letter-spacing: .06em;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.site-footer__nav li a:hover { opacity: 1; }
+.site-footer__nav li a:hover { opacity: .7; }
 .site-footer__copy {
   font-family: var(--en);
   font-size: clamp(9px,.75vw,11px);
   letter-spacing: .1em;
-  opacity: .4;
+  color: #555555;
+  opacity: .8;
 }
 
 /* ── Legal Page ─────────────────────────────────────────────── */
